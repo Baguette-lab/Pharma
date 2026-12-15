@@ -1,0 +1,1 @@
+if(get('large',false))document.body.classList.add('large');$('#textsize').onclick=()=>{document.body.classList.toggle('large');put('large',document.body.classList.contains('large'))};if(get('theme',false))document.body.classList.add('dark');$('#theme').onclick=()=>{document.body.classList.toggle('dark');put('theme',document.body.classList.contains('dark'))};render();
